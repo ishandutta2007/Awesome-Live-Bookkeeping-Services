@@ -51,7 +51,7 @@ The dedicated global bookkeeping services market is estimated at **$9.6B–$12.7
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
 - **[Odoo Community Accounting (`odoo/odoo`)](https://github.com/odoo/odoo)** [![Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 modular open-source ERP and bookkeeping suite supporting automated bank synchronization, smart reconciliation models, invoicing, and multi-user CPA collaboration.
